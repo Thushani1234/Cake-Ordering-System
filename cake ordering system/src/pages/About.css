@@ -1,0 +1,271 @@
+.about-advanced {
+  background: #fafafa;
+}
+
+/* INTRO */
+.about-intro {
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.intro-overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 10%;
+}
+
+.intro-overlay h1 {
+  font-size: 52px;
+  margin-bottom: 15px;
+}
+
+.intro-overlay p {
+  max-width: 700px;
+  font-size: 18px;
+}
+
+/* STORY */
+.about-story {
+  padding: 70px 8%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.story-text h2 {
+  font-size: 34px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.story-text p {
+  color: #555;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.story-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* VALUES */
+.about-values {
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  background: rgb(228, 218, 218);
+}
+
+.value-card {
+  padding: 30px;
+  border-radius: 18px;
+  background: #350404;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+  text-align: center;
+  transition: transform 0.4s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-12px);
+}
+
+.value-card img {
+  width: 50px;
+  height: 70px;
+  object-fit: cover;
+  margin-bottom: 20px;
+
+}
+
+.value-card  {
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* METRICS */
+.about-metrics {
+  padding: 100px 10%;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  text-align: center;
+}
+
+.about-metrics::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.metric {
+  position: relative;
+}
+
+.metric span {
+  font-size: 38px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+/* CTA */
+.about-cta {
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  background: #2a2a2a;
+  color: white;
+}
+
+.cta-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.cta-text p {
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.cta-text button {
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  background: maroon;
+  color: rgb(236, 234, 234);
+  cursor: pointer;
+}
+
+.cta-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-story,
+  .about-cta {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-overlay h1 {
+    font-size: 40px;
+  }
+}
+/* STORY CONTAINER */
+.story-text {
+  padding: 5px 0;
+}
+
+/* HEADING */
+.story-text h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--primary);
+  position: relative;
+  margin-bottom: 30px;
+}
+
+/* DECORATIVE LINE */
+.story-text h2::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #6b0f1a, #d46a6a);
+  bottom: -10px;
+  left: 0;
+  border-radius: 4px;
+}
+
+/* PARAGRAPHS */
+.story-text p {
+  font-size: 20px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 18px;
+  max-width: 500px;
+  font-weight: bold;
+}
+
+/* STORY BOX */
+.story-box {
+  background: linear-gradient(135deg, #ffffff, #fff5f5);
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+/* SOFT DECORATION */
+.story-box::before {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: var(--secondary);
+  top: -50px;
+  right: -50px;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+/* HEADING */
+.story-box h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* UNDERLINE */
+.story-box h2::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #6b0f1a, #d46a6a);
+  bottom: -10px;
+  left: 0;
+  border-radius: 4px;
+}
+
+/* PARAGRAPHS */
+.story-box p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 18px;
+  max-width: 520px;
+  font-weight: 600;
+}
+
+/* FIRST PARAGRAPH HIGHLIGHT */
+
+.story-box {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.story-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,49 @@
+/* MAIN NAVBAR */
+.navbar {
+  background-color: #6b0f1a; /* dark maroon */
+  padding: 25px 0;
+}
+
+/* CONTAINER */
+.nav-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.nav-logo {
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* MENU */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* LINKS */
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 6px 10px;
+  transition: background 0.3s, color 0.3s;
+  font-weight: bold;
+}
+
+/* HOVER EFFECT */
+.nav-menu li a:hover {
+  background-color: white;
+  color: #6b0f1a;
+  border-radius: 3px;
+}

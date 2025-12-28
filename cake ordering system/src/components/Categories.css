@@ -1,0 +1,180 @@
+.category-section {
+  padding: 40px 0;
+  background-color: #ffffff;
+
+  /* THIS centers BOTH divs */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ONLINE CAKE SHOP BOX */
+.info-box {
+  width: 1100px;              /* fixed width */
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 30px;
+  background-color: #fff;
+}
+
+/* HIGHLIGHTED TITLE */
+.info-heading {
+  background-color: #f1f1f1;
+  padding: 6px 12px;
+  display: inline-block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.info-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* CATEGORY GRID */
+.category-grid {
+  width: 1100px;              /* SAME width as box */
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  text-align: center;
+}
+
+/* CARD */
+.category-card img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border: 1px solid #f8f4f4;
+}
+
+.category-card p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+/* Decorative Online Cake Shop Box */
+.info-box {
+  position: relative;
+  background: linear-gradient(135deg, #fffafa, #f9e6e6);
+  border: 2px solid #6b0f1a;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Soft hover effect */
+.info-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+/* Decorative top bar */
+.info-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(to right, #6b0f1a, #a31621);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Highlighted title improvement */
+.info-heading {
+  background: linear-gradient(to right, #6b0f1a, #a31621);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 6px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Text refinement */
+.info-text {
+  font-size: 15px;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* CATEGORY GRID */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* CATEGORY CARD */
+.category-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* IMAGE */
+.category-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+/* HOVER EFFECT */
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.category-card:hover img {
+  transform: scale(1.12);
+  filter: brightness(0.8);
+}
+
+/* TEXT */
+.category-card p {
+  margin: 12px 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: #6b0f1a;
+}
+.page-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.page-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.page-header h2::after {
+  content: "";
+  position: absolute;
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(90deg, #6b0f1a, #d46a6a);
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 4px;
+}
+
+.page-header p {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #666;
+}

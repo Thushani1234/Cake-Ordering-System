@@ -1,0 +1,22 @@
+.hero {
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay for readability */
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 25px;
+  border-radius: 6px;
+}
+
+.hero-overlay h1 {
+  color: white;
+  font-size: 32px;
+  text-align: center;
+}
